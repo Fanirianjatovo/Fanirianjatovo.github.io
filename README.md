@@ -90,24 +90,33 @@ portfolio/
 ### 🛠️ Compétences
 
 - **Front-end** : HTML, CSS, JavaScript, Vue.js, Angular
-- **Back-end** : PHP, Laravel, Node.js
+- **Back-end** : PHP, Laravel, Node.js, Python, Django, PostgreSQL
 - **Outils** : Git, Docker, Testing
 
 ### 💼 Projets
 
-1. **Système de Gestion d'École**
+1. **PIKA SHOOT**
+   - Rôle : Chef de projet et développeur
+   - Frontend : Angular
+   - Backend : Django / Python
+   - Infrastructure : Docker / PostgreSQL
+   - Description : Écosystème de divertissement football comprenant pronostics audiovisuels, communauté, formations aux paris sportifs, merchandising, séries TV, musique, collections numériques/papier glacé, jeux vidéo à récompenses et gags humoristiques
+
+2. **Système de Gestion d'École**
    - Frontend : Angular
    - Backend : Node.js
+   - Base de données : PostgreSQL
    - Description : Application complète de gestion scolaire
 
-2. **Agence Immobilière**
+3. **Agence Immobilière**
    - Frontend : Angular
-   - Backend : Laravel
+   - Backend : Node.js
+   - Base de données : PostgreSQL
    - Description : Plateforme immobilière avec recherche et réservations
 
 ### 📞 Contact
 
-- Téléphone, Email, LinkedIn, GitHub
+- Téléphone, Email, LinkedIn, GitHub, Facebook
 - Formulaire de contact fonctionnel
 
 ## 🎨 Personnalisation
@@ -164,6 +173,7 @@ Ce projet est sous licence MIT - voir le fichier [LICENSE](LICENSE) pour plus de
 - 📧 Email : fanirianjatovorandrianekena@gmail.com
 - 💼 LinkedIn : [Profil LinkedIn](https://www.linkedin.com/in/fanirianjatovo-randrianekena-6782b2288/)
 - 🐙 GitHub : [Fanirianjatovo](https://github.com/Fanirianjatovo)
+- 📘 Facebook : [Randrianekena Fanirianjatovo](https://www.facebook.com/njattunekena.randriah.5)
 
 ---
 

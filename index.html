@@ -3,12 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Fanirianjatovo Randrianekena | Développeur Web</title>  
+    <meta
+      name="description"
+      content="Portfolio de Fanirianjatovo Randrianekena, développeur web full-stack et chef de projet. Découvrez ses réalisations, compétences et coordonnées."
+    />
+    <meta name="theme-color" content="#f5f7fb" />
+    <title>Fanirianjatovo Randrianekena | Développeur Full-Stack</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
   </head>
@@ -16,47 +21,60 @@
   <body>
     <header>
       <div class="container">
-        <h1>Fanirianjatovo</h1>
-        <nav>
+        <a class="brand" href="#home" aria-label="Retour à l'accueil">
+          <span class="brand-mark">F</span>
+          <span>Fanirianjatovo<span class="brand-dot">.</span></span>
+        </a>
+        <nav aria-label="Navigation principale">
           <a href="#about">À propos</a>
           <a href="#skills">Compétences</a>
           <a href="#projects">Projets</a>
           <a href="#contact">Contact</a>
         </nav>
-        <button id="theme-toggle" aria-label="Basculer le thème">🌙</button>
+        <button id="theme-toggle" aria-label="Activer le thème sombre" aria-pressed="false">☾</button>
       </div>
     </header>
 
-    <section class="hero">
+    <section class="hero" id="home">
       <div class="container">
-        <h2>Développeur Web Full-Stack</h2>
+        <p class="eyebrow"><span class="status-dot"></span> Disponible pour de nouvelles collaborations</p>
+        <h2>Je conçois des expériences web <span>utiles et performantes.</span></h2>
         <p>
-          Je crée des expériences web modernes, accessibles et performantes avec
-          passion.
+          Développeur full-stack et chef de projet, je transforme des idées en
+          produits numériques fiables, de la conception à la mise en ligne.
         </p>
-        <a href="#projects" class="cta-button">Voir mes projets</a>
+        <div class="hero-actions">
+          <a href="#projects" class="cta-button">Découvrir mes projets <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="text-button">Me contacter</a>
+        </div>
+        <div class="hero-stack" aria-label="Technologies principales">
+          <span>Angular</span><span>Node.js</span><span>Python</span><span>PostgreSQL</span>
+        </div>
       </div>
     </section>
 
     <section id="about">
       <div class="container">
+        <p class="section-kicker">Qui suis-je ?</p>
         <h2>À propos de moi</h2>
         <div class="about-content">
           <div class="about-text">
             <p>
-              Bonjour ! Je suis Fanirianjatovo, développeur web passionné
-              spécialisé en technologies front-end et back-end. Avec une
-              expertise en HTML, CSS, JavaScript, Vue.js, Angular et Laravel, je
-              transforme des idées en applications web robustes et intuitives.
+              Je suis Fanirianjatovo Randrianekena, développeur web full-stack
+              et chef de projet. J’interviens sur la conception d’interfaces,
+              le développement d’API et la mise en place de solutions adaptées
+              aux besoins des utilisateurs.
             </p>
             <p>
-              Mon approche combine créativité, rigueur technique et attention
-              aux détails pour livrer des produits de qualité.
+              Mon rôle de chef de projet sur PIKA SHOOT m’amène également à
+              coordonner les besoins produit et les choix techniques. J’accorde
+              une attention particulière à la qualité, à la collaboration et à
+              la maintenabilité.
             </p>
           </div>
           <div class="about-image">
             <img
-              src="image.png"
+              src="WhatsApp%20Image%202026-12-02%20at%2010.54.27%20AM%20(1).jpeg"
               alt="Photo de profil de Fanirianjatovo"
               class="profile-photo"
             />
@@ -67,7 +85,8 @@
 
     <section id="skills">
       <div class="container">
-        <h2>Mes Compétences</h2>
+        <p class="section-kicker">Mon savoir-faire</p>
+        <h2>Compétences & technologies</h2>
         <div class="skills-grid">
           <div class="skill-card">
             <h3>Front-end</h3>
@@ -85,6 +104,9 @@
               <li>PHP</li>
               <li>Laravel</li>
               <li>Node.js</li>
+              <li>Python & Django</li>
+              <li>PostgreSQL</li>
+              <li>Docker</li>
               <li>MySQL</li>
             </ul>
           </div>
@@ -102,8 +124,43 @@
 
     <section id="projects">
       <div class="container">
-        <h2>Mes Projets</h2>
+        <p class="section-kicker">Sélection de réalisations</p>
+        <h2>Projets récents</h2>
         <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-image pikashoot-cover">
+              <img
+                src="pikashoot.png"
+                alt="Logo officiel PIKA SHOOT"
+                class="pikashoot-logo"
+              />
+            </div>
+            <h3>PIKA SHOOT</h3>
+            <p>
+              Plateforme de divertissement football pour laquelle je suis
+              chef de projet et développeur. Je participe à la conception d'un
+              écosystème qui transforme les pronostics en contenus audiovisuels,
+              anime une communauté, propose des formations aux paris sportifs,
+              du merchandising, des séries télévisées, de la musique, des
+              collections de joueurs et des jeux vidéo à récompenses.
+            </p>
+            <div class="project-tags" aria-label="Technologies utilisées">
+              <span>Angular</span>
+              <span>Django</span>
+              <span>Python</span>
+              <span>Docker</span>
+              <span>PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://pikashoot.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                >Visiter pikashoot.com</a>
+            </div>
+          </div>
+
           <div class="project-card">
             <div class="project-image">
               <img
@@ -115,13 +172,20 @@
             <h3>Système de Gestion d'École</h3>
             <p>
               Application complète de gestion scolaire développée avec Angular
-              pour le frontend et Node.Js pour le backend. Gestion des élèves,
-              enseignants, cours, notes et calendrier académique.
+              pour le frontend, Node.js pour le backend et PostgreSQL pour la
+              base de données. Gestion des élèves, enseignants, cours, notes
+              et calendrier académique.
             </p>
+            <div class="project-tags" aria-label="Technologies utilisées">
+              <span>Angular</span>
+              <span>Node.js</span>
+              <span>PostgreSQL</span>
+            </div>
             <div class="project-links">
               <a
                 href="https://angular.gasyhouse.mg"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="project-link"
                 >Site en ligne</a
               >
@@ -138,14 +202,21 @@
             </div>
             <h3>Agence Immobilière</h3>
             <p>
-              Plateforme immobilière complète avec Angular pour le frontend et
-              Node.Js pour le backend. Recherche de propriétés, gestion des
-              annonces, contacts et réservations.
+              Plateforme immobilière complète développée avec Angular pour le
+              frontend, Node.js pour le backend et PostgreSQL pour la base de
+              données. Recherche de propriétés, gestion des annonces, contacts
+              et réservations.
             </p>
+            <div class="project-tags" aria-label="Technologies utilisées">
+              <span>Angular</span>
+              <span>Node.js</span>
+              <span>PostgreSQL</span>
+            </div>
             <div class="project-links">
               <a
                 href="https://sandboxfront.gasyhouse.mg"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="project-link"
                 >Site en ligne</a
               >
@@ -157,11 +228,13 @@
 
     <section id="contact">
       <div class="container">
-        <h2>Contactez-moi</h2>
+        <p class="section-kicker">Parlons de votre projet</p>
+        <h2>Me contacter</h2>
         <div class="contact-content">
           <div class="contact-info">
             <p>
-              Intéressé par une collaboration ? N'hésitez pas à me contacter !
+              Une idée, une mission ou une collaboration en tête ? Écrivez-moi,
+              je serai heureux d’en discuter avec vous.
             </p>
             <div class="contact-details">
               <p>
@@ -179,13 +252,23 @@
                 <a
                   href="https://www.linkedin.com/in/fanirianjatovo-randrianekena-6782b2288/"
                   target="_blank"
+                  rel="noopener noreferrer"
                   >Profil LinkedIn</a
                 >
               </p>
               <p>
                 <span class="contact-icon">🐙</span><strong>GitHub:</strong>
-                <a href="https://github.com/Fanirianjatovo" target="_blank"
+                <a href="https://github.com/Fanirianjatovo" target="_blank" rel="noopener noreferrer"
                   >Fanirianjatovo</a
+                >
+              </p>
+              <p>
+                <span class="contact-icon">📘</span><strong>Facebook:</strong>
+                <a
+                  href="https://www.facebook.com/njattunekena.randriah.5"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Randrianekena Fanirianjatovo</a
                 >
               </p>
               <p>
@@ -199,6 +282,7 @@
             </div>
           </div>
           <form class="contact-form">
+            <p class="form-intro">Envoyez-moi un message</p>
             <div class="form-group">
               <label for="name">Nom</label>
               <input type="text" id="name" name="name" required />
@@ -216,7 +300,7 @@
                 required
               ></textarea>
             </div>
-            <button type="submit" class="cta-button">Envoyer</button>
+            <button type="submit" class="cta-button">Préparer l’e-mail <span aria-hidden="true">→</span></button>
           </form>
         </div>
       </div>
@@ -224,16 +308,26 @@
 
     <footer>
       <div class="container">
-        <p>&copy; 2026 Fanirianjatovo. Tous droits réservés.</p>
+        <p>&copy; <span id="current-year">2026</span> Fanirianjatovo Randrianekena. Tous droits réservés.</p>
         <div class="social-links">
-          <a href="#" aria-label="LinkedIn">💼</a>
           <a
-            href="https://github.com/Fanirianjatovo/Fanirianjatovo.github.io"
+            href="https://www.linkedin.com/in/fanirianjatovo-randrianekena-6782b2288/"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a>
+          <a
+            href="https://github.com/Fanirianjatovo"
             aria-label="GitHub"
             target="_blank"
-            >🐙</a
-          >
-          <a href="#" aria-label="Twitter">🐦</a>
+            rel="noopener noreferrer"
+            >GitHub</a>
+          <a
+            href="https://www.facebook.com/njattunekena.randriah.5"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook</a>
         </div>
       </div>
     </footer>
